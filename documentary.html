@@ -1,0 +1,63 @@
+ (cd "$(git rev-parse --show-toplevel)" && git apply --3way <<'EOF' 
+diff --git a/documentary.html b/documentary.html
+new file mode 100644
+index 0000000000000000000000000000000000000000..83652b788986bcdf105c01418b416c5dba09b51d
+--- /dev/null
++++ b/documentary.html
+@@ -0,0 +1,53 @@
++<!DOCTYPE html>
++<html lang="en">
++  <head>
++    <meta charset="UTF-8" />
++    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
++    <title>World Perspectives | Documentary</title>
++    <link rel="stylesheet" href="styles.css" />
++  </head>
++  <body>
++    <header class="site-header">
++      <div class="container nav-wrap">
++        <a class="brand" href="index.html">🌍 World Perspectives</a>
++        <nav aria-label="Primary navigation">
++          <ul class="nav-links">
++            <li><a href="index.html">Introduction</a></li>
++            <li><a class="active" href="documentary.html">Documentary</a></li>
++            <li><a href="research.html">Research Paper</a></li>
++          </ul>
++        </nav>
++      </div>
++    </header>
++
++    <main class="section">
++      <div class="container">
++        <p class="eyebrow">Short Documentary</p>
++        <h1>Interview Voices Across Cultures</h1>
++        <p>
++          This page is dedicated to your documentary. Replace the placeholder
++          embed below with your final video link (YouTube, Vimeo, or local file)
++          when ready.
++        </p>
++
++        <div class="video-frame" role="region" aria-label="Documentary video">
++          <iframe
++            src="https://www.youtube.com/embed/dQw4w9WgXcQ"
++            title="Documentary placeholder video"
++            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
++            allowfullscreen
++          ></iframe>
++        </div>
++
++        <div class="note-box">
++          <h2>How to update this section</h2>
++          <ol>
++            <li>Upload your documentary to YouTube or Vimeo.</li>
++            <li>Replace the <code>iframe src</code> URL in this page.</li>
++            <li>Update the title/description text to match your final project.</li>
++          </ol>
++        </div>
++      </div>
++    </main>
++  </body>
++</html>
+ 
+EOF
+)
