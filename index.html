@@ -1,0 +1,127 @@
+ (cd "$(git rev-parse --show-toplevel)" && git apply --3way <<'EOF' 
+diff --git a/index.html b/index.html
+new file mode 100644
+index 0000000000000000000000000000000000000000..476a93524d062f6925e06cb85b52f1c45a410b5d
+--- /dev/null
++++ b/index.html
+@@ -0,0 +1,117 @@
++<!DOCTYPE html>
++<html lang="en">
++  <head>
++    <meta charset="UTF-8" />
++    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
++    <title>World Perspectives | Introduction</title>
++    <link rel="stylesheet" href="styles.css" />
++  </head>
++  <body>
++    <header class="site-header">
++      <div class="container nav-wrap">
++        <a class="brand" href="index.html">🌍 World Perspectives</a>
++        <nav aria-label="Primary navigation">
++          <ul class="nav-links">
++            <li><a class="active" href="index.html">Introduction</a></li>
++            <li><a href="documentary.html">Documentary</a></li>
++            <li><a href="research.html">Research Paper</a></li>
++          </ul>
++        </nav>
++      </div>
++    </header>
++
++    <main>
++      <section class="hero">
++        <div class="container hero-grid">
++          <div>
++            <p class="eyebrow">A Student-Led Cultural Exploration</p>
++            <h1>Different Cultures, Shared Humanity</h1>
++            <p>
++              Welcome to a project built from real conversations with people from
++              around the world. Through interviews, stories, and reflections,
++              this website explores cultural traditions, values, stereotypes,
++              and the meaningful similarities and differences that connect us.
++            </p>
++            <div class="hero-actions">
++              <a class="btn" href="documentary.html">Watch the Documentary</a>
++              <a class="btn btn-secondary" href="research.html"
++                >Read the Research Paper</a
++              >
++            </div>
++          </div>
++          <img
++            class="hero-image"
++            src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=1200&q=80"
++            alt="A colorful world map and travel elements"
++          />
++        </div>
++      </section>
++
++      <section class="section colorful-band">
++        <div class="container">
++          <h2>What this website includes</h2>
++          <div class="card-grid">
++            <article class="card">
++              <h3>🎥 Short Documentary</h3>
++              <p>
++                A visual story created from interviews, highlighting lived
++                experiences, identity, and perspectives from different cultures.
++              </p>
++            </article>
++            <article class="card">
++              <h3>📄 Research Paper</h3>
++              <p>
++                A written analysis based on interview data, discussing themes
++                such as stereotypes, traditions, values, and social norms.
++              </p>
++            </article>
++            <article class="card">
++              <h3>🤝 Shared Similarities</h3>
++              <p>
++                Despite cultural differences, many interviewees shared common
++                hopes: family, opportunity, belonging, and respect.
++              </p>
++            </article>
++          </div>
++        </div>
++      </section>
++
++      <section class="section image-gallery">
++        <div class="container">
++          <h2>Global Culture Showcase</h2>
++          <p>
++            A visual celebration of cultural diversity from communities around
++            the world.
++          </p>
++          <div class="gallery-grid">
++            <img
++              src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=900&q=80"
++              alt="Lantern festival at night"
++            />
++            <img
++              src="https://images.unsplash.com/photo-1516834474-48c0abc00f06?auto=format&fit=crop&w=900&q=80"
++              alt="Traditional dancers in colorful attire"
++            />
++            <img
++              src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=900&q=80"
++              alt="Busy market scene with cultural crafts"
++            />
++            <img
++              src="https://images.unsplash.com/photo-1484914440268-8d352fe4db95?auto=format&fit=crop&w=900&q=80"
++              alt="People celebrating together in a city square"
++            />
++          </div>
++        </div>
++      </section>
++    </main>
++
++    <footer class="site-footer">
++      <div class="container">
++        <p>
++          Created to explore cultural diversity through interviews, film, and
++          research.
++        </p>
++      </div>
++    </footer>
++  </body>
++</html>
+ 
+EOF
+)
